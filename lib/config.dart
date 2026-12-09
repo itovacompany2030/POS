@@ -3,12 +3,12 @@ import 'dart:ui';
 
 class Config {
 
-  static String baseUrl = 'https://pos.dorob.org/';
+  static String baseUrl = 'https://test.itova.net/';
   static int? userId;
-       String clientId = '5',
-        clientSecret = 'Klu9wIzo455wBvDz1yOKxhPuvhZkcGyuYe5nCt6t',
+       String clientId = '88',
+        clientSecret = 'dtKC4l2z9CZfg5cHCGwodc6NDKGf0psiME6vrBmu',
         copyright = '\u00a9',
-        appName = "Dorob POS",
+        appName = "Takamoul",
         version = 'V 1.7.2',
       splashScreen = '${Config.baseUrl}uploads/mobile/welcome.jpg',
       loginScreen = '${Config.baseUrl}uploads/mobile/login.jpg',
