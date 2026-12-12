@@ -20,7 +20,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - aitovacompany@gmail.com
+          - itovacompany@gmail.com
         notify:
           success: true
           failure: true
@@ -48,7 +48,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - your_email@example.com
+          - itovacompany@gmail.com
         notify:
           success: true
           failure: true
