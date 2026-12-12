@@ -3,7 +3,7 @@ import 'dart:ui';
 
 class Config {
 
-  static String baseUrl = 'https://test.itova.net/';
+  static String baseUrl = 'https://test.itova.net/public/';
   static int? userId;
        String clientId = '88',
         clientSecret = 'dtKC4l2z9CZfg5cHCGwodc6NDKGf0psiME6vrBmu',
